@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achira Hosaka - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="glow-bg top-left"></div>
+    <div class="glow-bg bottom-right"></div>
+
+    <!-- Ambient Floating Items -->
+    <div class="ambient-float" style="width: 40px; height: 40px; top: 15%; left: 8%; animation-delay: 0s;"></div>
+    <div class="ambient-float" style="width: 25px; height: 25px; top: 55%; right: 12%; animation-delay: 3s;"></div>
+    <div class="ambient-float" style="width: 60px; height: 60px; top: 75%; left: 18%; animation-delay: 7s;"></div>
+    <div class="ambient-float" style="width: 30px; height: 30px; top: 35%; right: 8%; animation-delay: 5s;"></div>
+    <div class="ambient-float" style="width: 50px; height: 50px; top: 25%; right: 28%; animation-delay: 2s;"></div>
+    <div class="ambient-float" style="width: 35px; height: 35px; top: 85%; right: 35%; animation-delay: 8s;"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <span class="neon-text">ACHIRA</span>.PORTFOLIO
+        </div>
+        <div class="menu-icon" id="menu-icon">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <div class="nav-links" id="nav-links">
+            <a href="#home" data-en="Home" data-th="หน้าแรก">Home</a>
+            <a href="#about" data-en="About" data-th="เกี่ยวกับฉัน">About</a>
+            <a href="#skills" data-en="Skills" data-th="ทักษะ">Skills</a>
+            <a href="#portfolio" data-en="Portfolio" data-th="ผลงาน">Portfolio</a>
+            <a href="#contact" data-en="Contact" data-th="ติดต่อ">Contact</a>
+            <button id="lang-toggle" class="lang-btn">TH / EN</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero reveal-up">
+        <div class="hero-content">
+            <h2 data-en="Hello, I'm" data-th="สวัสดีครับ ผมชื่อ">Hello, I'm</h2>
+            <h1 class="gradient-text" data-en="Achira Hosaka" data-th="นายอชิระ โฮซากะ">Achira Hosaka</h1>
+            <h3 data-en="Developer & Creator" data-th="นักพัฒนา และ ครีเอเตอร์">Developer & Creator</h3>
+            <p class="tagline" data-en="Building the future, one line of code at a time."
+                data-th="สร้างสรรค์อนาคต ด้วยโค้ดทีละบรรทัด">Building the future, one line of code at a time.</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn primary-btn" data-en="View Work" data-th="ดูผลงาน">View Work</a>
+                <a href="#contact" class="btn secondary-btn" data-en="Contact Me" data-th="ติดต่อ">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-image-container">
+            <div class="image-wrapper">
+                <!-- ใส่รูปภาพโปรไฟล์ของคุณที่นี่ -->
+                <img src="assets/profile.png" alt="Achira Hosaka" id="profile-img"
+                    onerror="this.src='https://via.placeholder.com/400x500/1a1a24/ff6b00?text=Your+Photo+Here'">
+            </div>
+            <div class="floating-badge badge-1"><i class="fa-brands fa-python"></i></div>
+            <div class="floating-badge badge-2"><i class="fa-solid fa-code"></i></div>
+            <div class="floating-badge badge-3"><i class="fa-solid fa-microchip"></i></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2 class="section-title reveal-up" data-en="About Me" data-th="เกี่ยวกับฉัน">About Me</h2>
+        <div class="about-container glass-panel">
+            <div class="quote-box reveal-left">
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+                <p class="quote-text"
+                    data-en='"Life is like code. Bugs are bound to happen, but they can be fixed. Never give up until it runs successfully."'
+                    data-th='"ชีวิตก็เหมือนโค้ด Bug ย่อมมี แต่ต้องแก้ไขให้ได้ ไม่ยอมแพ้จนกว่าจะรันผ่าน"'>"Life is like
+                    code. Bugs are bound to happen, but they can be fixed. Never give up until it runs successfully."
+                </p>
+            </div>
+            <div class="about-details reveal-right">
+                <div class="about-row">
+                    <div class="detail-item">
+                        <i class="fa-solid fa-user"></i>
+                        <div>
+                            <strong data-en="Nickname:" data-th="ชื่อเล่น:">Nickname:</strong>
+                            <span data-en="Achi" data-th="อชิ">Achi</span>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-solid fa-calendar"></i>
+                        <div>
+                            <strong data-en="Born:" data-th="วันเกิด:">Born:</strong>
+                            <span data-en="6 February 2010" data-th="6 กุมภาพันธ์ 2553">6 February 2010</span>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-solid fa-globe"></i>
+                        <div>
+                            <strong data-en="Nationality:" data-th="เชื้อชาติ:">Nationality:</strong>
+                            <span data-en="Thai-Japanese" data-th="ไทย-ญี่ปุ่น">Thai-Japanese</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-row">
+                    <div class="detail-item">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <div>
+                            <strong data-en="Education:" data-th="ศึกษาที่:">Education:</strong>
+                            <span data-en="Sarasas Witaed Suvarnabhumi School"
+                                data-th="โรงเรียนสารสาสน์วิเทศสุวรรณภูมิ">Sarasas Witaed Suvarnabhumi School</span>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fa-solid fa-laptop-code"></i>
+                        <div>
+                            <strong data-en="Major:" data-th="สายการเรียน:">Major:</strong>
+                            <span data-en="Computer and Technology" data-th="คอมพิวเตอร์และเทคโนโลยี">Computer and
+                                Technology</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="section-header reveal-up">
+            <h2 class="section-title" data-en="My Tech Stack" data-th="ทักษะความสามารถ">My Tech Stack</h2>
+            <p class="section-subtitle" data-en="I constantly try to improve" data-th="ผมพัฒนาตัวเองอยู่เสมอ">I
+                constantly try to improve</p>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-tag reveal-left" style="transition-delay: 0.1s;"><i class="fa-brands fa-python"></i>
+                Python</div>
+            <div class="skill-tag reveal-left" style="transition-delay: 0.2s;"><i class="fa-solid fa-microchip"></i>
+                Arduino</div>
+            <div class="skill-tag reveal-left" style="transition-delay: 0.3s;"><i class="fa-brands fa-html5"></i> HTML5
+            </div>
+            <div class="skill-tag reveal-up" style="transition-delay: 0.4s;"><i class="fa-brands fa-css3-alt"></i> CSS3
+            </div>
+            <div class="skill-tag reveal-up" style="transition-delay: 0.5s;"><i class="fa-brands fa-js"></i> JavaScript
+            </div>
+            <div class="skill-tag reveal-up" style="transition-delay: 0.6s;"><i class="fa-brands fa-php"></i> PHP</div>
+            <div class="skill-tag reveal-right" style="transition-delay: 0.7s;"><i class="fa-solid fa-database"></i> SQL
+            </div>
+            <div class="skill-tag reveal-right" style="transition-delay: 0.8s;"><i class="fa-solid fa-pen-nib"></i>
+                Canva</div>
+            <div class="skill-tag reveal-right" style="transition-delay: 0.9s;"><i class="fa-solid fa-image"></i>
+                Photoshop</div>
+            <div class="skill-tag reveal-right" style="transition-delay: 1.0s;"><i class="fa-solid fa-video"></i> CapCut
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <h2 class="section-title reveal-up" data-en="My Works & Competitions" data-th="ผลงานและการแข่งขัน">My Works &
+            Competitions</h2>
+
+        <!-- Category 1: National Competitions -->
+        <h3 class="category-title reveal-up" data-en="National Competitions" data-th="การแข่งขันระดับประเทศ">
+            การแข่งขันระดับประเทศ</h3>
+        <div class="portfolio-list">
+
+            <!-- Portfolio Item 1: Robot & Innovation Challenge -->
+            <div class="portfolio-card reveal-up">
+                <div class="portfolio-header">
+                    <h3 data-en="1st Runner-Up Award: Robot & Innovation Challenge 2026"
+                        data-th="ได้รับรางวัลรองชนะเลิศ อันดับ 1 การแข่งขัน Robot & Innovation Challenge 2026">
+                        ได้รับรางวัลรองชนะเลิศ อันดับ 1 การแข่งขัน Robot & Innovation Challenge 2026</h3>
+                    <p class="portfolio-organizer">
+                        <strong data-en="Award:" data-th="รางวัล:">Award:</strong>
+                        <span data-en="Her Royal Highness Princess Maha Chakri Sirindhorn's Royal Trophy"
+                            data-th="พร้อมโล่พระราชทาน สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ สยามบรมราชกุมารี">พร้อมโล่พระราชทาน
+                            สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ สยามบรมราชกุมารี</span>
+                    </p>
+                </div>
+
+                <div class="portfolio-body">
+                    <!-- Images -->
+                    <div class="portfolio-images">
+                        <img src="assets/innovation1.jpg" alt="รูปรับรางวัล" class="portfolio-img">
+                        <img src="assets/innovation2.jpg" alt="รูปรับรางวัล" class="portfolio-img">
+                    </div>
+
+                    <!-- Details & Badges -->
+                    <div class="portfolio-details">
+                        <div class="portfolio-badges">
+                            <span class="card-badge badge-dark" data-en="1st Runner-Up"
+                                data-th="รองชนะเลิศ อันดับ 1">รองชนะเลิศ อันดับ 1</span>
+                            <span class="card-badge badge-light" data-en="Robotics"
+                                data-th="หุ่นยนต์และนวัตกรรม">หุ่นยนต์และนวัตกรรม</span>
+                            <span class="card-badge badge-light"><i class="fa-solid fa-location-dot"></i> <span
+                                    data-en="Bansomdejchaopraya Rajabhat University"
+                                    data-th="มหาวิทยาลัยราชภัฏบ้านสมเด็จเจ้าพระยา">มหาวิทยาลัยราชภัฏบ้านสมเด็จเจ้าพระยา</span></span>
+                            <span class="card-badge badge-border">18 มกราคม 2569</span>
+                        </div>
+                        <p class="portfolio-desc"
+                            data-en="Achieved the 1st Runner-Up Award and received Her Royal Highness Princess Maha Chakri Sirindhorn's Royal Trophy in the Robot & Innovation Challenge 2026. The competition was held at Bansomdejchaopraya Rajabhat University on Sunday, January 18, 2026. Representing Sarasas Witaed Suvarnabhumi School as Mathayom 4 students (Team includes: Mr. Ariyarach Oun-Aura, Mr. Achira Hosaka, Mr. Wuttichat Thongraj)."
+                            data-th="ได้รับรางวัลรองชนะเลิศ อันดับ 1 พร้อมโล่พระราชทาน สมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็จพระเทพรัตนราชสุดาฯ สยามบรมราชกุมารี จากการแข่งขัน Robot & Innovation Challenge 2026 ณ มหาวิทยาลัยราชภัฏบ้านสมเด็จเจ้าพระยา ในวันอาทิตย์ที่ 18 มกราคม 2569 ในฐานะตัวแทนนักเรียนระดับชั้นมัธยมศึกษาปีที่ 4 โรงเรียนสารสาสน์วิเทศสุวรรณภูมิ (สมาชิก: นายอชิระ โฮซากะ,นายอริย์ธัช อุ่นอุรา, นายอติชาติ ทองราช)">
+                            ได้รับรางวัลรองชนะเลิศ อันดับ 1 พร้อมโล่พระราชทาน สมเด็จพระกนิษฐาธิราชเจ้า
+                            กรมสมเด็จพระเทพรัตนราชสุดาฯ สยามบรมราชกุมารี จากการแข่งขัน Robot & Innovation Challenge 2026
+                            ณ มหาวิทยาลัยราชภัฏบ้านสมเด็จเจ้าพระยา ในวันอาทิตย์ที่ 18 มกราคม 2569
+                            ในฐานะตัวแทนนักเรียนระดับชั้นมัธยมศึกษาปีที่ 4 โรงเรียนสารสาสน์วิเทศสุวรรณภูมิ (สมาชิก:
+                            นายอริย์ธัช อุ่นอุรา, นายอชิระ โฮซากะ, นายวุฒิชาติ ทองราช)
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Portfolio Item 2: Robotics Competition (Duplicate content from Image 2) -->
+            <div class="portfolio-card reveal-up">
+                <div class="portfolio-header">
+                    <h3 data-en="Excellent Award: Robotics and Aerospace Science Skills Competition"
+                        data-th="ได้รับรางวัลยอดเยี่ยม การแข่งขันทักษะทางวิชาการด้านหุ่นยนต์ และวิทยาศาสตร์อากาศยาน">
+                        ได้รับรางวัลยอดเยี่ยม การแข่งขันทักษะทางวิชาการด้านหุ่นยนต์ และวิทยาศาสตร์อากาศยาน</h3>
+                    <p class="portfolio-organizer">
+                        <strong data-en="Competition:" data-th="รายการแข่งขัน:">Competition:</strong>
+                        <span
+                            data-en="MITR PHOL KRABYAI RATCHABURI GRAND ROBOTICS CHAMPIONSHIP 2025 X TO BE NUMBER ONE ROBOT 2025"
+                            data-th="MITR PHOL KRABYAI RATCHABURI GRAND ROBOTICS CHAMPIONSHIP 2025 X TO BE NUMBER ONE ROBOT 2025">MITR
+                            PHOL KRABYAI RATCHABURI GRAND ROBOTICS CHAMPIONSHIP 2025 X TO BE NUMBER ONE ROBOT
+                            2025</span>
+                    </p>
+                </div>
+
+                <div class="portfolio-body">
+                    <!-- Images -->
+                    <div class="portfolio-images">
+                        <img src="assets/mitrphol1.jpg" alt="รูปรวมทีมและรับรางวัล" class="portfolio-img">
+                        <img src="assets/mitrphol2.jpg" alt="รูปถ่ายหน้างาน" class="portfolio-img">
+                    </div>
+
+                    <!-- Details & Badges -->
+                    <div class="portfolio-details">
+                        <div class="portfolio-badges">
+                            <span class="card-badge badge-dark" data-en="Excellent Award"
+                                data-th="รางวัลยอดเยี่ยม">รางวัลยอดเยี่ยม</span>
+                            <span class="card-badge badge-light" data-en="Robotics" data-th="หุ่นยนต์">หุ่นยนต์</span>
+                            <span class="card-badge badge-light"><i class="fa-solid fa-location-dot"></i> <span
+                                    data-en="Ban Pong, Ratchaburi" data-th="อ.บ้านโป่ง จ.ราชบุรี">อ.บ้านโป่ง
+                                    จ.ราชบุรี</span></span>
+                            <span class="card-badge badge-border">20-22 พฤศจิกายน 2568</span>
+                        </div>
+                        <p class="portfolio-desc"
+                            data-en="Received the Excellent Award in the Robotics and Aerospace Science Skills Competition at the MITR PHOL KRABYAI RATCHABURI GRAND ROBOTICS CHAMPIONSHIP 2025 X TO BE NUMBER ONE ROBOT 2025, a Royal Trophy Competition. The event was held at Anuban Thetsaban Tambon Krabyai School, Ban Pong District, Ratchaburi Province from November 20-22, 2025. Representing Sarasas Witaed Suvarnabhumi School as Mathayom 4 students (Team includes: Mr. Thanawat Thungprom, Mr. Achira Hosaka)."
+                            data-th="ได้รับรางวัลยอดเยี่ยม การแข่งขันทักษะทางวิชาการด้านหุ่นยนต์ และวิทยาศาสตร์อากาศยาน ในรายการ MITR PHOL KRABYAI RATCHABURI GRAND ROBOTICS CHAMPIONSHIP 2025 X TO BE NUMBER ONE ROBOT 2025 ชิงถ้วยพระราชทาน ณ โรงเรียนอนุบาลเทศบาล ตำบลกรับใหญ่ อำเภอบ้านโป่ง จังหวัดราชบุรี ระหว่างวันที่ 20-22 พฤศจิกายน 2568 ในฐานะตัวแทนนักเรียนระดับชั้นมัธยมศึกษาปีที่ 4 โรงเรียนสารสาสน์วิเทศสุวรรณภูมิ (สมาชิก: นายธนวรรธน์ ทั่งพรม, นายอชิระ โฮซากะ)">
+                            ได้รับรางวัลยอดเยี่ยม การแข่งขันทักษะทางวิชาการด้านหุ่นยนต์ และวิทยาศาสตร์อากาศยาน ในรายการ
+                            MITR PHOL KRABYAI RATCHABURI GRAND ROBOTICS CHAMPIONSHIP 2025 X TO BE NUMBER ONE ROBOT 2025
+                            ชิงถ้วยพระราชทาน ณ โรงเรียนอนุบาลเทศบาล ตำบลกรับใหญ่ อำเภอบ้านโป่ง จังหวัดราชบุรี
+                            ระหว่างวันที่ 20-22 พฤศจิกายน 2568 ในฐานะตัวแทนนักเรียนระดับชั้นมัธยมศึกษาปีที่ 4
+                            โรงเรียนสารสาสน์วิเทศสุวรรณภูมิ (สมาชิก: นายธนวรรธน์ ทั่งพรม, นายอชิระ โฮซากะ)
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Category 2: Academic Competitions -->
+        <h3 class="category-title reveal-up" data-en="Academic Competitions" data-th="ผลงานการแข่งขันด้านวิชาการ">
+            ผลงานการแข่งขันด้านวิชาการ</h3>
+        <div class="portfolio-list">
+
+            <!-- Portfolio Item: Science Project PBL -->
+            <div class="portfolio-card reveal-up">
+                <div class="portfolio-header">
+                    <h3 data-en="1st Prize: Science Project PBL"
+                        data-th="รางวัลชนะเลิศ การแข่งขันโครงงานวิทยาศาสตร์ PBL">
+                        รางวัลชนะเลิศ การแข่งขันโครงงานวิทยาศาสตร์ PBL</h3>
+                    <p class="portfolio-organizer">
+                        <strong data-en="School:" data-th="โรงเรียน:">School:</strong>
+                        <span data-en="Sarasas Witaed Suvarnabhumi"
+                            data-th="สารสาสน์วิเทศสุวรรณภูมิ">สารสาสน์วิเทศสุวรรณภูมิ</span>
+                    </p>
+                </div>
+
+                <div class="portfolio-body">
+                    <!-- Images -->
+                    <div class="portfolio-images">
+                        <img src="assets/pbl1.jpg" alt="รางวัลชนะเลิศ โครงงานวิทยาศาสตร์" class="portfolio-img">
+                        <img src="assets/pbl2.jpg" alt="นำเสนอโครงงาน" class="portfolio-img">
+                        <img src="assets/pbl3.jpg" alt="ภาพรวมทีมงาน PBL" class="portfolio-img">
+                    </div>
+
+                    <!-- Details & Badges -->
+                    <div class="portfolio-details">
+                        <div class="portfolio-badges">
+                            <span class="card-badge badge-dark" data-en="1st Prize"
+                                data-th="รางวัลชนะเลิศ">รางวัลชนะเลิศ</span>
+                            <span class="card-badge badge-light" data-en="Coding & AI" data-th="Coding & AI">Coding &
+                                AI</span>
+                            <span class="card-badge badge-light" data-en="Science Project"
+                                data-th="โครงงานวิทยาศาสตร์">โครงงานวิทยาศาสตร์</span>
+                        </div>
+                        <p class="portfolio-desc"
+                            data-en="Achieved the 1st Prize Award in the Science Project PBL (Project Based Learning) competition at Sarasas Witaed Suvarnabhumi School. The winning project was an 'AI-Based Face Recognition Attendance System with RFID,' which utilized advanced Coding skills and Artificial Intelligence (AI) technology to develop an efficient classroom management system."
+                            data-th="ได้รับรางวัลชนะเลิศ จากการแข่งขันโครงงานวิทยาศาสตร์ PBL (Project Based Learning) ของโรงเรียนสารสาสน์วิเทศสุวรรณภูมิ ด้วยนวัตกรรมโครงงานเรื่อง 'ระบบเช็คชื่อด้วยใบหน้าและบัตรนักเรียน (AI-Based Face Recognition Attendance System with RFID)' โดยประยุกต์ใช้ทักษะด้านการเขียนโปรแกรม (Coding) และเทคโนโลยีปัญญาประดิษฐ์ (AI) ในการพัฒนาระบบเพื่อช่วยเพิ่มประสิทธิภาพในการจัดการชั้นเรียน">
+                            ได้รับรางวัลชนะเลิศ จากการแข่งขันโครงงานวิทยาศาสตร์ PBL (Project Based Learning)
+                            ของโรงเรียนสารสาสน์วิเทศสุวรรณภูมิ ด้วยนวัตกรรมโครงงานเรื่อง
+                            'ระบบเช็คชื่อด้วยใบหน้าและบัตรนักเรียน (AI-Based Face Recognition Attendance System with
+                            RFID)' โดยประยุกต์ใช้ทักษะด้านการเขียนโปรแกรม (Coding) และเทคโนโลยีปัญญาประดิษฐ์ (AI)
+                            ในการพัฒนาระบบเพื่อช่วยเพิ่มประสิทธิภาพในการจัดการชั้นเรียน
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Space for future items -->
+            <div class="portfolio-card empty-card reveal-up"
+                style="border: 2px dashed rgba(255, 107, 0, 0.3); align-items: center; justify-content: center; min-height: 250px;">
+                <i class="fa-solid fa-plus"
+                    style="font-size: 3rem; color: var(--neon-orange); margin-bottom: 15px;"></i>
+                <h3 data-en="More Coming Soon" data-th="เตรียมพบกับผลงานใหม่ๆ" style="font-size: 1.5rem;">More Coming
+                    Soon</h3>
+                <p data-en="Space reserved for future projects and achievements." data-th="พื้นที่สำหรับผลงานในอนาคต"
+                    class="portfolio-desc" style="text-align: center;">Space reserved for future projects and
+                    achievements.</p>
+            </div>
+        </div>
+
+        <!-- Category 3: Participated Activities & Volunteering -->
+        <h3 class="category-title reveal-up" data-en="Participated Activities & Volunteering"
+            data-th="กิจกรรมที่เข้าร่วมและจิตอาสา">
+            กิจกรรมที่เข้าร่วมและจิตอาสา</h3>
+        <div class="portfolio-list">
+
+            <!-- Portfolio Item: Class Helper -->
+            <div class="portfolio-card reveal-up">
+                <div class="portfolio-header">
+                    <h3 data-en="Outstanding Class Helper Award 2025"
+                        data-th="รางวัลหัวหน้าห้องเรียนดีเด่น (Class Helper) ประจำปีการศึกษา 2568">
+                        รางวัลหัวหน้าห้องเรียนดีเด่น (Class Helper) ประจำปีการศึกษา 2568</h3>
+                    <p class="portfolio-organizer">
+                        <strong data-en="Event:" data-th="กิจกรรม:">Event:</strong>
+                        <span data-en="CLASS HELPER Gr.10/4 Certificate Ceremony"
+                            data-th="พิธีมอบเกียรติบัตร Class Helper ระดับชั้น ม.4/4">พิธีมอบเกียรติบัตร Class Helper
+                            ระดับชั้น ม.4/4</span>
+                    </p>
+                </div>
+
+                <div class="portfolio-body">
+                    <!-- Images -->
+                    <div class="portfolio-images">
+                        <img src="assets/classhelper.jpg" alt="รับเกียรติบัตร Class Helper" class="portfolio-img">
+                    </div>
+
+                    <!-- Details & Badges -->
+                    <div class="portfolio-details">
+                        <div class="portfolio-badges">
+                            <span class="card-badge badge-dark" data-en="Class Helper"
+                                data-th="หัวหน้าห้องเรียน">หัวหน้าห้องเรียน</span>
+                            <span class="card-badge badge-light" data-en="Exemplary Leader"
+                                data-th="ผู้นำแบบอย่าง">ผู้นำแบบอย่าง</span>
+                            <span class="card-badge badge-light"><i class="fa-solid fa-graduation-cap"></i> <span
+                                    data-en="Sarasas Witaed Suvarnabhumi"
+                                    data-th="สารสาสน์วิเทศสุวรรณภูมิ">สารสาสน์วิเทศสุวรรณภูมิ</span></span>
+                            <span class="card-badge badge-border">ปีการศึกษา 2568</span>
+                        </div>
+                        <p class="portfolio-desc"
+                            data-en="Received the Outstanding Class Helper Award for Grade 10/4 in the 2025 academic year. Honored as a 'Creative and Exemplary Leader' (ผู้นำที่สร้างสรรค์และเป็นแบบอย่างที่ดี) by Sarasas Witaed Suvarnabhumi School. This award highlights my dedication to supporting teachers, assisting classmates, taking responsibility for the classroom, and being a good role model for the community."
+                            data-th="ได้รับคัดเลือกให้เป็นหัวหน้าห้องเรียนดีเด่น (Class Helper) ระดับชั้นมัธยมศึกษาปีที่ 4/4 ประจำปีการศึกษา 2568 โดยได้รับรางวัลเชิดชูเกียรติในฐานะ 'ผู้นำที่สร้างสรรค์และเป็นแบบอย่างที่ดี' จากโรงเรียนสารสาสน์วิเทศสุวรรณภูมิ รางวัลนี้แสดงถึงความเสียสละ ทั้งในการช่วยเหลืองานของคุณครู การดูแลอำนวยความสะดวกให้เพื่อนร่วมชั้นเรียน ตลอดจนความรับผิดชอบในการเป็นผู้นำและเป็นแบบอย่างที่ดีให้กับส่วนรวม">
+                            ได้รับคัดเลือกให้เป็นหัวหน้าห้องเรียนดีเด่น (Class Helper) ระดับชั้นมัธยมศึกษาปีที่ 4/4
+                            ประจำปีการศึกษา 2568 โดยได้รับรางวัลเชิดชูเกียรติในฐานะ
+                            'ผู้นำที่สร้างสรรค์และเป็นแบบอย่างที่ดี' จากโรงเรียนสารสาสน์วิเทศสุวรรณภูมิ
+                            รางวัลนี้แสดงถึงความเสียสละ ทั้งในการช่วยเหลืองานของคุณครู
+                            การดูแลอำนวยความสะดวกให้เพื่อนร่วมชั้นเรียน
+                            ตลอดจนความรับผิดชอบในการเป็นผู้นำและเป็นแบบอย่างที่ดีให้กับส่วนรวม
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Portfolio Item: Student Council -->
+            <div class="portfolio-card reveal-up">
+                <div class="portfolio-header">
+                    <h3 data-en="Student Council Selection" data-th="ได้รับการคัดเลือกเป็นคณะกรรมการสภานักเรียน">
+                        ได้รับการคัดเลือกเป็นคณะกรรมการสภานักเรียน</h3>
+                    <p class="portfolio-organizer">
+                        <strong data-en="Role:" data-th="บทบาท:">Role:</strong>
+                        <span data-en="Student Council Member"
+                            data-th="คณะกรรมการสภานักเรียน">คณะกรรมการสภานักเรียน</span>
+                    </p>
+                </div>
+
+                <div class="portfolio-body">
+                    <!-- Images -->
+                    <div class="portfolio-images">
+                        <img src="assets/studentcouncil.jpg" alt="คณะกรรมการสภานักเรียน" class="portfolio-img">
+                        <img src="assets/studentcouncil2.jpg" alt="รูปรวมสภา" class="portfolio-img">
+                    </div>
+
+                    <!-- Details & Badges -->
+                    <div class="portfolio-details">
+                        <div class="portfolio-badges">
+                            <span class="card-badge badge-dark" data-en="Student Council"
+                                data-th="สภานักเรียน">สภานักเรียน</span>
+                            <span class="card-badge badge-light" data-en="Leadership"
+                                data-th="ความเป็นผู้นำ">ความเป็นผู้นำ</span>
+                            <span class="card-badge badge-light" data-en="Volunteering" data-th="จิตอาสา">จิตอาสา</span>
+                        </div>
+                        <p class="portfolio-desc"
+                            data-en="Selected to serve as a member of the Student Council. Dedicated to organizing school activities, representing the student body, and contributing to a positive school environment through various volunteer and public service initiatives."
+                            data-th="ได้รับการคัดเลือกให้ดำรงตำแหน่งเป็นคณะกรรมการสภานักเรียน มีหน้าที่รับผิดชอบในการจัดและส่งเสริมกิจกรรมต่างๆ ภายในโรงเรียน เป็นตัวแทนกระบอกเสียงให้กับนักเรียน ตลอดจนอุทิศตนเพื่อทำงานจิตอาสาและสร้างสรรค์สภาพแวดล้อมที่ดีให้กับส่วนรวม">
+                            ได้รับการคัดเลือกให้ดำรงตำแหน่งเป็นคณะกรรมการสภานักเรียน
+                            มีหน้าที่รับผิดชอบในการจัดและส่งเสริมกิจกรรมต่างๆ ภายในโรงเรียน
+                            เป็นตัวแทนกระบอกเสียงให้กับนักเรียน
+                            ตลอดจนอุทิศตนเพื่อทำงานจิตอาสาและสร้างสรรค์สภาพแวดล้อมที่ดีให้กับส่วนรวม
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Space for future items -->
+            <div class="portfolio-card empty-card reveal-up"
+                style="border: 2px dashed rgba(255, 107, 0, 0.3); align-items: center; justify-content: center; min-height: 250px;">
+                <i class="fa-solid fa-plus"
+                    style="font-size: 3rem; color: var(--neon-orange); margin-bottom: 15px;"></i>
+                <h3 data-en="More Coming Soon" data-th="เตรียมพบกับผลงานใหม่ๆ" style="font-size: 1.5rem;">More Coming
+                    Soon</h3>
+                <p data-en="Space reserved for future projects and achievements." data-th="พื้นที่สำหรับผลงานในอนาคต"
+                    class="portfolio-desc" style="text-align: center;">Space reserved for future projects and
+                    achievements.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title reveal-up" data-en="Get In Touch" data-th="ติดต่อ">Get In Touch</h2>
+        <div class="contact-container glass-panel">
+            <div class="contact-info reveal-left">
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot contact-icon"></i>
+                    <div>
+                        <h4 data-en="Address" data-th="ที่อยู่">Address</h4>
+                        <p data-en="Your Address Here (e.g., Bangkok, Thailand)"
+                            data-th="99/13 ถ.กาญจนาภิเษก เขตประเวศ แขวงประเวศ กรุงเทพมหานคร">Your Address Here (e.g.,
+                            Bangkok, Thailand)</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope contact-icon"></i>
+                    <div>
+                        <h4 data-en="Email" data-th="อีเมล">Email</h4>
+                        <p>achira.h.business@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-phone contact-icon"></i>
+                    <div>
+                        <h4 data-en="Phone" data-th="เบอร์โทรศัพท์">Phone</h4>
+                        <p>+66 63 237 5301</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="social-links reveal-right">
+                <a href="https://github.com/Ichichi-dx" class="social-btn"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.facebook.com/achi.hosaka/" class="social-btn"><i
+                        class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/ichichi_ppee/" class="social-btn"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-btn"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Achira Hosaka. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
