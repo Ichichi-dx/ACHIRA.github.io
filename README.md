@@ -1,46 +1,46 @@
-# Achira Hosaka Portfolio
+# พอร์ตโฟลิโอ Achira Hosaka
 
-Welcome to your new portfolio website! This project is built using standard HTML, CSS, and vanilla JavaScript. No complex frameworks are required to run or edit this site.
+ยินดีต้อนรับสู่เว็บไซต์พอร์ตโฟลิโอของคุณ! โปรเจกต์นี้สร้างขึ้นด้วย HTML, CSS และ JavaScript พื้นฐาน (Vanilla JavaScript) โดยไม่จำเป็นต้องใช้เฟรมเวิร์กที่ซับซ้อนในการรันหรือแก้ไขเว็บไซต์
 
-## How to View Your Website
-You can simply open the `index.html` file in any web browser (Chrome, Safari, Edge, etc.) to view your website locally. 
+## วิธีเปิดดูเว็บไซต์
+คุณสามารถเปิดไฟล์ `index.html` ด้วยเว็บเบราว์เซอร์ใดก็ได้ (เช่น Chrome, Safari, Edge ฯลฯ) เพื่อดูเว็บไซต์บนเครื่องของคุณได้ทันที
 
-## How to Edit Your Content
+## วิธีแก้ไขเนื้อหา
 
-### 1. Profile Picture
-- Place your image (with the background removed) into the `assets` folder.
-- Ensure the image is named `profile.png`.
-- If you use a different name or format (like `.jpg`), open `index.html` and find line 39:
+### 1. รูปโปรไฟล์
+- วางไฟล์รูปภาพของคุณ (ที่ลบพื้นหลังแล้ว) ลงในโฟลเดอร์ `assets`
+- ตั้งชื่อไฟล์รูปภาพเป็น `profile.png`
+- หากใช้ชื่อไฟล์หรือนามสกุลอื่น (เช่น `.jpg`) ให้เปิดไฟล์ `index.html` แล้วไปที่บรรทัด 39:
   ```html
   <img src="assets/profile.png" alt="Achira Hosaka" id="profile-img" ...>
   ```
-  Change `assets/profile.png` to match your new filename.
+  เปลี่ยน `assets/profile.png` ให้ตรงกับชื่อไฟล์ใหม่ของคุณ
 
-### 2. Text Content (Bilingual)
-The website supports both English and Thai. To edit the text, open `index.html` and look for elements with both `data-en` and `data-th` attributes:
+### 2. เนื้อหาข้อความ (รองรับ 2 ภาษา)
+เว็บไซต์รองรับทั้งภาษาอังกฤษและภาษาไทย หากต้องการแก้ไขข้อความ ให้เปิดไฟล์ `index.html` แล้วมองหาอิลิเมนต์ที่มีแอตทริบิวต์ทั้ง `data-en` และ `data-th`:
   ```html
   <h2 data-en="Hello, I'm" data-th="สวัสดีครับ ผมชื่อ">Hello, I'm</h2>
   ```
-- Change the text inside the `data-en="..."` for English.
-- Change the text inside the `data-th="..."` for Thai.
-- Note: It is good practice to also change the actual text between the tags `>Hello, I'm<` for the default language (Thai is set as default in script.js currently).
+- แก้ไขข้อความภายใน `data-en="..."` สำหรับภาษาอังกฤษ
+- แก้ไขข้อความภายใน `data-th="..."` สำหรับภาษาไทย
+- หมายเหตุ: ควรแก้ข้อความที่อยู่ระหว่างแท็ก `>Hello, I'm<` ให้ตรงกับภาษาเริ่มต้นด้วย (ปัจจุบันตั้งค่าภาษาไทยเป็นภาษาเริ่มต้นใน `script.js`)
 
-### 3. Adding More Skills
-To add a new skill to the "My Tech Stack" section, open `index.html` and find the `<div class="skills-grid">` around line 76:
+### 3. การเพิ่มทักษะ (Skills)
+หากต้องการเพิ่มทักษะใหม่ในส่วน "My Tech Stack" ให้เปิดไฟล์ `index.html` แล้วหา `<div class="skills-grid">` บริเวณบรรทัด 76:
   ```html
   <div class="skill-tag"><i class="fa-brands fa-python"></i> Python</div>
   ```
-- Copy an existing line and change the name.
-- You can find more icons for your skills on [FontAwesome](https://fontawesome.com/icons).
+- คัดลอกบรรทัดที่มีอยู่เดิมแล้วเปลี่ยนชื่อทักษะ
+- สามารถค้นหาไอคอนเพิ่มเติมสำหรับทักษะต่าง ๆ ได้ที่ [FontAwesome](https://fontawesome.com/icons)
 
-### 4. Adding Portfolio Items
-To add a new project or competition, find the `<div class="portfolio-grid">` section:
-- Copy this block of code for a new item:
+### 4. การเพิ่มผลงานในพอร์ตโฟลิโอ
+หากต้องการเพิ่มโปรเจกต์หรือรายการแข่งขันใหม่ ให้หาส่วน `<div class="portfolio-grid">`:
+- คัดลอกชุดโค้ดด้านล่างนี้เพื่อสร้างรายการใหม่:
   ```html
   <div class="portfolio-card glass-panel">
       <div class="portfolio-img-placeholder">
           <span><i class="fa-solid fa-image"></i></span>
-          <!-- In the future, change this placeholder to an actual image tag like: -->
+          <!-- ในอนาคตสามารถเปลี่ยน placeholder นี้เป็นแท็กรูปภาพจริงได้ เช่น: -->
           <!-- <img src="assets/my-project.jpg" alt="Project Image" style="width: 100%; height: 100%; object-fit: cover;"> -->
       </div>
       <div class="portfolio-info">
@@ -49,7 +49,7 @@ To add a new project or competition, find the `<div class="portfolio-grid">` sec
       </div>
   </div>
   ```
-- Insert it before the "More Coming Soon" card.
+- นำไปแทรกไว้ก่อนการ์ด "More Coming Soon"
 
-## Future Plans
-If you want to host this website so everyone on the internet can see it, you can upload these files for free to services like **GitHub Pages**, **Vercel**, or **Netlify**.
+## แผนในอนาคต
+หากต้องการเผยแพร่เว็บไซต์นี้ให้ทุกคนบนอินเทอร์เน็ตสามารถเข้าชมได้ คุณสามารถอัปโหลดไฟล์เหล่านี้ได้ฟรีผ่านบริการอย่าง **GitHub Pages**, **Vercel** หรือ **Netlify**
